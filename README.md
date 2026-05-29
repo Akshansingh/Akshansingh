@@ -1,3 +1,4 @@
+AKSHAN SINGH 
 # 💫 About Me:
 An ambitious Computer Science Engineering student with a strong foundation in Data Engineering, Machine Learning, and Full-Stack Development. Focused on building end-to-end intelligent systems that transform raw data into meaningful, real-world solutions.<br><br>Experienced in designing scalable data pipelines using Kafka and Spark, developing machine learning and deep learning models for prediction and computer vision tasks, and creating production-ready full-stack applications with real user impact.<br><br>Driven by the intersection of Big Data and Artificial Intelligence, with a focus on building systems that are not only technically robust but also practically valuable across domains such as agriculture, education, and finance.
 
